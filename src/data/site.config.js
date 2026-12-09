@@ -16,14 +16,14 @@ export const site = {
   meta: {
     title: "Suraj & Soni — We're getting married",
     description:
-      "Join Suraj and Soni on 25 January 2027. Ceremony, celebrations, and all the details.",
+      "Join Suraj and Soni on 26 January 2027. Ceremony, celebrations, and all the details.",
   },
   couple: {
     partnerA: "Suraj",
     partnerB: "Soni",
   },
   hashtag: "#SurajWedsSoni",
-  weddingDateIso: "2027-01-25T16:30:00+05:30",
+  weddingDateIso: "2027-01-26T16:30:00+05:30",
   displayDate: "26 January 2027",
   city: "Mumbai, Maharashtra",
   music: {
